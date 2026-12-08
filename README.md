@@ -45,6 +45,7 @@ Raw spreadsheets make these questions hard to answer.
 ---
 
 **5. Goal of the Dashboard**
+
 To deliver a fully automatic secure and interactive dashboard visual tool that:
 - Shows the overall attrition picture at a glance
 - Helps HR teams spot high-risk departments and employee groups
