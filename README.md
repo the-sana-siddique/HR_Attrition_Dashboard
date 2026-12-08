@@ -6,7 +6,7 @@
 A dynamic, interactive Power BI dashboard built to understand why employees leave, where it happens most, and what organisations can do about it.
 ---
 
---2. Short Description**
+**2. Short Description**
 
 The **Employee Attrition Dashboard** is a visually engaging Power BI report designed to help HR teams and business leaders explore **X employees across X departments**, and see who is leaving and why. It highlights attrition by department, age group, gender, job role, income, and overtime.
 
