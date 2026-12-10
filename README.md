@@ -52,7 +52,18 @@ To deliver a fully automatic secure and interactive dashboard visual tool that:
 - Makes HR data easy to understand, even for non-technical people
 ---
 
-**6. Challenges & Learnings**
+
+**6. Screenshots**
+
+Overview :-
+<img width="1033" height="721" alt="HR_DeepDive_Screenshot" src="https://github.com/user-attachments/assets/9ab55fa4-6f1a-4796-b729-583cd088c0bd" />
+
+DeepDive :-
+<img width="1033" height="726" alt="HR_Overview_Screenshot" src="https://github.com/user-attachments/assets/683cb1e9-eaa5-490f-91c2-531995686a85" />
+
+
+
+**7. Challenges & Learnings**
 
 - **The disappearing chart:** My stacked column chart worked perfectly in Power BI Desktop but appeared blank after publishing, while other charts worked fine. Solving it taught me how the Power BI Service differs from Desktop and how to troubleshoot fields, filters, and visuals step by step.
 - **Cleaning messy data:** Power Query showed me that good analysis starts long before the first chart.
@@ -60,7 +71,7 @@ To deliver a fully automatic secure and interactive dashboard visual tool that:
 ---
 
 
-**7.👩‍💻 About Me**
+**8.👩‍💻 About Me**
 
 Hi, I'm Sana Bano Siddique, a Computer Science student who loves turning data into stories and is working towards a career as a Data Analyst. This project reflects where I am in my learning journey: curious, hands-on, and always improving.
 
