@@ -56,11 +56,10 @@ To deliver a fully automatic secure and interactive dashboard visual tool that:
 **6. Screenshots**
 
 Overview :-
-<img width="1033" height="721" alt="HR_DeepDive_Screenshot" src="https://github.com/user-attachments/assets/9ab55fa4-6f1a-4796-b729-583cd088c0bd" />
-
-DeepDive :-
 <img width="1033" height="726" alt="HR_Overview_Screenshot" src="https://github.com/user-attachments/assets/683cb1e9-eaa5-490f-91c2-531995686a85" />
 
+DeepDive :-
+<img width="1033" height="721" alt="HR_DeepDive_Screenshot" src="https://github.com/user-attachments/assets/9ab55fa4-6f1a-4796-b729-583cd088c0bd" />
 
 
 **7. Challenges & Learnings**
