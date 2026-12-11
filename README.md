@@ -14,7 +14,7 @@ Behind every "Yes" in the Attrition column is a real person who chose to walk aw
 
 ---
 
-**3. Tech Stack**
+**3. 💻Tech Stack**
 
 The dashboard was built using the following tools and technologies:
 
