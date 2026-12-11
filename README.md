@@ -1,4 +1,4 @@
-**HR_Attrition_Dashboard**
+**HR_Attrition_Dashboard📊**
 ---
 
 **1. People Analytics:** Employee Attrition Insights Dashboard
