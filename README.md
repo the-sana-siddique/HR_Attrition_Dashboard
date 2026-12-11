@@ -41,10 +41,10 @@ Yet leaders often struggle to answer simple questions quickly:
 - Are younger or newer employees more likely to leave?
 - Does overtime or low pay push people out?
 
-Raw spreadsheets make these questions hard to answer.
+Raw spreadsheets make these questions hard🤔 to answer.
 ---
 
-**5. Goal of the Dashboard**
+**5. 🎯Goal of the Dashboard**
 
 To deliver a fully automatic secure and interactive dashboard visual tool that:
 - Shows the overall attrition picture at a glance
